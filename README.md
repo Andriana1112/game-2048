@@ -1,4 +1,33 @@
-# Base layout template with Gulp, SCSS and Stylelint
-1. Create a repo using this template
-1. Replace `<your_account>` and `<repo_name>` with your Github username and the new repo name
-    - [DEMO LINK](https://<your_account>.github.io/<repo_name>/)
+# 2048 Game
+
+A classic 2048 puzzle game implementation built with vanilla JavaScript, HTML, and SCSS.
+
+## How to Play
+
+- Use arrow keys to move tiles
+- When two tiles with the same number touch, they merge into one
+- Try to create a tile with the number 2048 to win
+- The game ends when the board is full and no moves are possible
+
+## Features
+
+- Clean, responsive design
+- Smooth animations
+- Score tracking
+- Win/lose detection
+- Restart functionality
+
+## Getting Started
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Start the development server: `npm start`
+4. Open your browser and navigate to the local server URL
+
+## Build for Production
+
+Run `npm run build` to create a production build in the `dist` folder.
+
+## Deploy
+
+Run `npm run deploy` to deploy to GitHub Pages.
