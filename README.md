@@ -2,6 +2,8 @@
 
 A classic 2048 puzzle game implementation built with vanilla JavaScript, HTML, and SCSS.
 
+[DEMO LINK](https://andriana1112.github.io/game-2048/)
+
 ## How to Play
 
 - Use arrow keys to move tiles
